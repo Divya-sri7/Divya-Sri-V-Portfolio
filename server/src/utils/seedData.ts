@@ -1,0 +1,357 @@
+export const initialProfile = {
+  name: 'Divya Sri V',
+  title: 'B.E. Computer Science and Engineering Student',
+  careerFocus: 'Aspiring App Developer / Software Developer',
+  university: 'Dr. N.G.P Institute of Technology, Coimbatore',
+  degree: 'B.E. Computer Science and Engineering',
+  duration: '2024 – 2028',
+  summary:
+    'I’m Divya Sri V, a B.E. Computer Science and Engineering student and aspiring App Developer with a strong passion for technology and innovation. I am interested in software development, artificial intelligence, and problem-solving, with hands-on experience gained through academic projects and internships. I am eager to learn new technologies, contribute effectively to dynamic teams, and continuously grow while creating meaningful solutions and making a positive impact in the tech industry.',
+  email: 'divyasriv2310@gmail.com',
+  phone: '7397079131',
+  linkedin: 'https://www.linkedin.com/in/divyasri-vadivel',
+  github: 'https://github.com/Divya-sri7',
+  resumeUrl: '/uploads/resume/Divya_Sri_V_Resume.pdf',
+  profileImage: '',
+};
+
+export const initialProjects = [
+  {
+    title: 'AI-Powered Digital Leave Approval System',
+    slug: 'ai-powered-digital-leave-approval-system',
+    category: 'AI',
+    technologies: ['Flutter', 'Firebase', 'AI'],
+    description:
+      'Developed a digital platform for leave, on-duty, and academic request approvals with role-based workflows.',
+    features: [
+      'AI Attendance Predictor',
+      'AI Leave Reason Generator',
+      'AI Chatbot',
+      'Firebase Authentication',
+      'Firestore',
+      'Firebase Storage',
+      'Notifications',
+    ],
+    challenges: 'Streamlining multi-tier academic approval workflows with automated AI validation.',
+    solution: 'Integrated intelligent rule checks and automated notification pipelines with Firebase backend.',
+    image: '',
+    gallery: [],
+    githubUrl: '',
+    liveUrl: '',
+    featured: true,
+    order: 1,
+  },
+  {
+    title: 'Automated Gardening System',
+    slug: 'automated-gardening-system',
+    category: 'IoT',
+    technologies: ['NodeMCU', 'ESP8266', 'IoT', 'Blynk'],
+    description:
+      'Built an IoT-based gardening system to monitor soil moisture, temperature, humidity, and light intensity using multiple sensors.',
+    features: [
+      'Soil moisture monitoring',
+      'Temperature monitoring',
+      'Humidity monitoring',
+      'Light intensity monitoring',
+      'Automatic irrigation',
+      'Blynk remote monitoring',
+    ],
+    challenges: 'Ensuring reliable sensor data transmission in varying environmental conditions.',
+    solution: 'Designed calibration routines for capacitive soil moisture and automated pump triggers via Blynk IoT cloud.',
+    image: '',
+    gallery: [],
+    githubUrl: '',
+    liveUrl: '',
+    featured: true,
+    order: 2,
+  },
+  {
+    title: 'Sales Analysis Dashboard',
+    slug: 'sales-analysis-dashboard',
+    category: 'Data Analytics',
+    technologies: ['Power BI', 'Excel', 'DAX'],
+    description:
+      'Created an interactive Power BI dashboard to analyze sales, orders, products, and regional performance.',
+    features: [
+      'KPI dashboard',
+      'DAX calculations',
+      'Data cleaning',
+      'Slicers',
+      'Regional analysis',
+      'Product analysis',
+      'Interactive visualizations',
+    ],
+    challenges: 'Handling fragmented order datasets and complex Year-over-Year calculations.',
+    solution: 'Constructed star-schema data models with optimized DAX measures for real-time executive insights.',
+    image: '',
+    gallery: [],
+    githubUrl: '',
+    liveUrl: '',
+    featured: true,
+    order: 3,
+  },
+  {
+    title: 'Smart Basket System',
+    slug: 'smart-basket-system',
+    category: 'IoT',
+    technologies: ['Arduino', 'NodeMCU', 'RFID', 'Blynk'],
+    description:
+      'Developed an IoT-based smart shopping and billing system using RFID to automatically identify products and calculate total costs.',
+    features: [
+      'RFID product detection',
+      'Automatic billing',
+      'LCD display',
+      'Blynk monitoring',
+      'Wi-Fi communication',
+    ],
+    challenges: 'Real-time billing synchronization without latency or duplicate item counts.',
+    solution: 'Utilized debounce logic and RFID tag hashing to provide instantaneous checkout tallies.',
+    image: '',
+    gallery: [],
+    githubUrl: '',
+    liveUrl: '',
+    featured: true,
+    order: 4,
+  },
+  {
+    title: 'Smart CGPA Calculator',
+    slug: 'smart-cgpa-calculator',
+    category: 'Web',
+    technologies: ['HTML', 'Tailwind CSS', 'TypeScript', 'Supabase'],
+    description:
+      'Built a web application for SGPA/CGPA calculation, semester tracking, student/staff authentication, and academic performance analysis.',
+    features: [
+      'SGPA/CGPA calculation',
+      'Semester tracking',
+      'Student and staff authentication',
+      'Academic performance analysis',
+    ],
+    challenges: 'Supporting role-based access for students and staff while keeping multi-semester SGPA and cumulative CGPA calculations accurate.',
+    solution: 'Implemented a type-safe TypeScript and Tailwind CSS frontend backed by Supabase authentication and persistent semester records.',
+    image: '',
+    gallery: [],
+    githubUrl: '',
+    liveUrl: '',
+    featured: true,
+    order: 5,
+  },
+];
+
+export const initialSkills = [
+  // Programming
+  { name: 'Java', category: 'Programming', icon: 'Coffee', order: 1 },
+  { name: 'JavaScript', category: 'Programming', icon: 'Code', order: 2 },
+  { name: 'React.js', category: 'Programming', icon: 'Atom', order: 3 },
+  { name: 'Express.js', category: 'Programming', icon: 'Server', order: 4 },
+  { name: 'Node.js', category: 'Programming', icon: 'Terminal', order: 5 },
+
+  // Web Development
+  { name: 'HTML', category: 'Web Development', icon: 'Code', order: 6 },
+  { name: 'CSS', category: 'Web Development', icon: 'Palette', order: 7 },
+  { name: 'JavaScript', category: 'Web Development', icon: 'Code', order: 8 },
+  { name: 'Full Stack', category: 'Web Development', icon: 'Layers', order: 9 },
+
+  // Mobile Development
+  { name: 'Flutter', category: 'Mobile Development', icon: 'Smartphone', order: 10 },
+
+  // Database
+  { name: 'MySQL', category: 'Database', icon: 'Database', order: 11 },
+  { name: 'MongoDB', category: 'Database', icon: 'Server', order: 12 },
+  { name: 'Firebase', category: 'Database', icon: 'Database', order: 13 },
+
+  // Data & Analytics
+  { name: 'Data Analytics', category: 'Data & Analytics', icon: 'BarChart2', order: 14 },
+  { name: 'Power BI', category: 'Data & Analytics', icon: 'PieChart', order: 15 },
+  { name: 'DAX', category: 'Data & Analytics', icon: 'TrendingUp', order: 16 },
+
+  // Computer Science
+  { name: 'Data Structures and Algorithms', category: 'Computer Science', icon: 'Cpu', order: 17 },
+
+  // Soft Skills
+  { name: 'Quick Learner', category: 'Soft Skills', icon: 'Zap', order: 18 },
+  { name: 'Leadership', category: 'Soft Skills', icon: 'Award', order: 19 },
+  { name: 'Teamwork', category: 'Soft Skills', icon: 'Users', order: 20 },
+  { name: 'Problem Solving', category: 'Soft Skills', icon: 'CheckCircle2', order: 21 },
+  { name: 'Time Management', category: 'Soft Skills', icon: 'Clock', order: 22 },
+  { name: 'Adaptability', category: 'Soft Skills', icon: 'Compass', order: 23 },
+  { name: 'Communication', category: 'Soft Skills', icon: 'MessageSquare', order: 24 },
+];
+
+export const initialInternships = [
+  {
+    company: 'Terabite Global Solutions, Bangalore',
+    role: 'Flutter App Developer Intern',
+    location: 'Bangalore',
+    mode: 'Offline',
+    duration: 'Present',
+    project: '',
+    description: [
+      'Developing cross-platform mobile applications using Flutter and Dart.',
+      'Working with Firebase, APIs, debugging, and application testing.',
+      'Focusing on responsive UI and functional app features.',
+    ],
+    technologies: ['Flutter', 'Dart', 'Firebase', 'REST APIs'],
+    order: 1,
+  },
+  {
+    company: 'ServiceNow University & SmartBridge (AICTE)',
+    role: 'ServiceNow Virtual Internship Program',
+    location: '',
+    mode: 'Virtual',
+    duration: 'Issued July 06, 2026',
+    project: '',
+    description: [
+      'Completed ServiceNow Administration Fundamentals and Welcome to ServiceNow Micro Certification.',
+      'Explored Introduction to Agentic AI, Introduction to Flows, and Automated Test Framework (ATF) Essentials.',
+      'Worked on Get Started with Reports and Certified System Administrator (CSA) Exam Preparation.',
+      'Certificate ID: SNU2030812',
+    ],
+    technologies: ['ServiceNow', 'Agentic AI', 'Flows', 'ATF', 'Reports', 'CSA Prep'],
+    order: 2,
+  },
+  {
+    company: 'EtherInfotech',
+    role: 'MERN Stack Developer Intern',
+    location: 'Coimbatore',
+    mode: 'Offline',
+    duration: 'May 15 – May 31, 2026',
+    project: 'Daily Expense Tracker',
+    description: [
+      'Developed a Daily Expense Tracker web application.',
+      'Implemented adding, editing, deleting, and categorizing expenses.',
+      'Worked with MongoDB, Express.js, React.js, and Node.js.',
+    ],
+    technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
+    order: 3,
+  },
+  {
+    company: 'Microsoft',
+    role: 'Microsoft Elevate – Power BI Intern',
+    location: '',
+    mode: 'Virtual',
+    duration: 'December 18, 2025 – January 25, 2026',
+    project: 'Sales Analysis Dashboard',
+    description: [
+      'Developed an interactive Sales Analysis Dashboard.',
+      'Performed data cleaning and KPI tracking.',
+      'Used DAX calculations.',
+      'Created dynamic visualizations.',
+      'Analyzed regional sales, customer orders, and product trends.',
+    ],
+    technologies: ['Power BI', 'DAX', 'Excel', 'Data Visualization'],
+    order: 4,
+  },
+];
+
+export const initialEducation = [
+  {
+    institution: 'Dr. N.G.P Institute of Technology',
+    degree: 'B.E. Computer Science and Engineering',
+    score: '',
+    year: '2024 – 2028',
+    location: 'Coimbatore',
+    order: 1,
+  },
+  {
+    institution: 'Lakshmi Matric Hr Sec School',
+    degree: 'HSC',
+    score: '91.17%',
+    year: '2023 – 2024',
+    location: 'Manapparai',
+    order: 2,
+  },
+  {
+    institution: 'Lakshmi Matric Hr Sec School',
+    degree: 'SSLC',
+    score: '96.4%',
+    year: '2021 – 2022',
+    location: 'Manapparai',
+    order: 3,
+  },
+];
+
+export const initialAchievements = [
+  {
+    title: 'TNWISE 2026 Hackathon',
+    award: 'Special Mention + ₹10,000 Cash Prize',
+    organization: 'TANCAM',
+    description: 'Theme: Smart Agriculture and Rural Innovation',
+    year: '2026',
+    order: 1,
+  },
+  {
+    title: 'BIT Hackathon 2025',
+    award: 'Participated in Season 1 & Season 2',
+    organization: 'Bannari Amman Institute of Technology',
+    description: 'Participated in Season 1 & Season 2 Hackathon challenges.',
+    year: '2025',
+    order: 2,
+  },
+  {
+    title: 'Srinivasa Ramanujan Mathematical Competition',
+    award: 'Cleared up to Level 3',
+    organization: 'ISTE Tamil Nadu Section',
+    description: 'Cleared up to Level 3 in the state-level mathematics competition.',
+    year: '2024',
+    order: 3,
+  },
+];
+
+export const initialCertifications = [
+  {
+    title: 'NPTEL – Cloud Computing',
+    organization: 'NPTEL',
+    score: 'Elite + Silver (76%)',
+    description: 'Comprehensive study of cloud computing architecture, virtualization, and distributed services.',
+    year: '2026',
+    order: 0,
+  },
+  {
+    title: 'NPTEL – Introduction to IoT',
+    organization: 'NPTEL',
+    score: 'Elite + Silver (75%)',
+    description: 'Comprehensive study of Internet of Things architecture, sensors, and protocols.',
+    year: '2025',
+    order: 1,
+  },
+  {
+    title: 'Data Analytics Job Simulation',
+    organization: 'Deloitte (Forage)',
+    score: '',
+    description: 'Completed practical tasks in Data analysis and Forensic technology (Feb – Jul 2026).',
+    year: '2026',
+    order: 2,
+  },
+  {
+    title: 'Microsoft Power BI',
+    organization: 'Microsoft',
+    score: '',
+    description: 'Focus: Data Visualization & Business Analytics',
+    year: '2026',
+    order: 3,
+  },
+  {
+    title: 'HTML Training',
+    organization: 'IIT Bombay Spoken Tutorial',
+    score: '87.50%',
+    description: 'Web development foundation course and certification.',
+    year: '2026',
+    order: 4,
+  },
+  {
+    title: 'Artificial Intelligence Traineeship',
+    organization: 'AI Traineeship',
+    score: '',
+    description: 'Focus: AI Concepts & Applications',
+    year: '2025',
+    order: 5,
+  },
+  {
+    title: 'Python 3.4.3 Training',
+    organization: 'IIT Bombay Spoken Tutorial',
+    score: '',
+    description: 'Python programming syntax, logic building, and data structures.',
+    year: '2024',
+    order: 6,
+  },
+];
